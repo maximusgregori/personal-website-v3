@@ -11,6 +11,8 @@
   "dependencies": {
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
+    "dotted-map": "^3.1.0",
+    "embla-carousel-react": "^8.6.0",
     "lucide-react": "^1.97.0",
     "motion": "^15.0.4",
     "next": "16.5.3",

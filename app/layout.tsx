@@ -16,6 +16,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Max Gregori",
+  description:
+    "Founder and CEO of Protea and Director of Business Development at Integrity Healthcare IT Solutions.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
