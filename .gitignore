@@ -34,3 +34,4 @@ yarn-error.log*
 
 # Private project notes, kept local
 /CLAUDE.md
+/prompts/
