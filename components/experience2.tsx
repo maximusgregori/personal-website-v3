@@ -9,7 +9,7 @@ import { Safari } from "@/components/ui/safari";
 
 const productScreen = {
   url: "proteahq.com",
-  imageSrc: "/images/protea-product.png",
+  imageSrc: "/images/protea-product.webp",
   imageAlt: "Protea product screen showing a list of technology projects",
 };
 
